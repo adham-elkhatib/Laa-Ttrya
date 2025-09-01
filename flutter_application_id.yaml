@@ -1,0 +1,8 @@
+flutter_application_id:
+  android:
+    id: "com.example.laa_ttrya"
+    name: "La Ttraya"
+  ios:
+    id: "com.example.laa_ttrya"
+    name: "La Ttraya"
+#LINK - flutter pub run flutter_application_id:main -f flutter_application_id.yaml
